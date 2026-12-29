@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<rect width="900" height="390" fill="white"/>
+<text x="450" y="45" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold">Model comparison on unseen Divar listings</text>
+<text x="450" y="78" text-anchor="middle" font-family="Arial" font-size="16" fill="#555">Lower MAPE is better</text>
+<g font-family="Arial" font-size="17">
+<text x="40" y="145">Median baseline</text><rect x="250" y="120" width="474" height="34" rx="6" fill="#9ca3af"/><text x="737" y="144">5.93%</text>
+<text x="40" y="215">Polynomial Ridge</text><rect x="250" y="190" width="373" height="34" rx="6" fill="#2563eb"/><text x="636" y="214">4.66%</text>
+<text x="40" y="285">Random Forest</text><rect x="250" y="260" width="398" height="34" rx="6" fill="#16a34a"/><text x="661" y="284">4.97%</text>
+</g>
+<text x="450" y="350" text-anchor="middle" font-family="Arial" font-size="14" fill="#555">Cleaned unseen Divar listings, n=3,323</text>
+</svg>

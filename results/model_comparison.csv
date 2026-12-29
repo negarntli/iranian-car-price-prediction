@@ -1,0 +1,4 @@
+model,r2,mape_percent
+Median same model/year,0.743,5.93
+Polynomial Ridge,0.841,4.66
+Random Forest,0.823,4.97
